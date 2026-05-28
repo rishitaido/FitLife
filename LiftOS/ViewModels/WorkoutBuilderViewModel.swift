@@ -10,6 +10,31 @@ final class WorkoutBuilderViewModel {
 
     private let startedAt = Date()
 
+    init() {}
+
+    init(routine: Routine) {
+        title = routine.name
+        draftExercises = routine.exercises
+            .sorted { $0.orderIndex < $1.orderIndex }
+            .map { plannedExercise in
+                DraftWorkoutExercise(
+                    exerciseNameSnapshot: plannedExercise.exerciseNameSnapshot,
+                    orderIndex: plannedExercise.orderIndex,
+                    sets: plannedExercise.plannedSets
+                        .sorted { $0.setNumber < $1.setNumber }
+                        .map { plannedSet in
+                            DraftWorkoutSet(
+                                setNumber: plannedSet.setNumber,
+                                weight: plannedSet.weight,
+                                reps: plannedSet.reps,
+                                rpe: nil,
+                                isWarmup: plannedSet.isWarmup
+                            )
+                        }
+                )
+            }
+    }
+
     var canSave: Bool {
         draftExercises.contains { !$0.sets.isEmpty }
     }
@@ -81,6 +106,9 @@ final class WorkoutBuilderViewModel {
             }
             return workoutExercise
         }
+        session.totalVolume = session.displayTotalVolume
+        session.totalSets = session.displayTotalSets
+        session.prCount = 0
 
         modelContext.insert(session)
     }

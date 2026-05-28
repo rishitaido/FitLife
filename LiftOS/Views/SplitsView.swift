@@ -4,11 +4,38 @@ import SwiftUI
 struct SplitsView: View {
     @Environment(\.modelContext) private var modelContext
     @Query(sort: \TrainingSplit.createdAt, order: .reverse) private var splits: [TrainingSplit]
-    @State private var isCreatingSplit = false
+    @Query(sort: \Routine.updatedAt, order: .reverse) private var routines: [Routine]
+    @State private var isCreatingRoutine = false
+    @State private var routineToEdit: Routine?
 
     var body: some View {
         NavigationStack {
             List {
+                Section("Routines") {
+                    if routines.isEmpty {
+                        Text("No routines yet")
+                            .foregroundStyle(.secondary)
+                    } else {
+                        ForEach(routines) { routine in
+                            Button {
+                                routineToEdit = routine
+                            } label: {
+                                VStack(alignment: .leading, spacing: 6) {
+                                    Text(routine.name)
+                                        .font(.headline)
+                                        .foregroundStyle(.primary)
+                                    Text(routine.exercises.sorted { $0.orderIndex < $1.orderIndex }.map(\.exerciseNameSnapshot).joined(separator: " · "))
+                                        .font(.subheadline)
+                                        .foregroundStyle(.secondary)
+                                        .lineLimit(2)
+                                }
+                            }
+                        }
+                        .onDelete(perform: deleteRoutines)
+                    }
+                }
+
+                Section("Splits") {
                 if splits.isEmpty {
                     Text("No splits yet")
                         .foregroundStyle(.secondary)
@@ -46,19 +73,23 @@ struct SplitsView: View {
                     }
                     .onDelete(perform: deleteSplits)
                 }
+                }
             }
-            .navigationTitle("Splits")
+            .navigationTitle("Routines")
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {
-                        isCreatingSplit = true
+                        isCreatingRoutine = true
                     } label: {
-                        Label("Create Split", systemImage: "plus")
+                        Label("Create Routine", systemImage: "plus")
                     }
                 }
             }
-            .sheet(isPresented: $isCreatingSplit) {
-                CreateSplitView()
+            .fullScreenCover(isPresented: $isCreatingRoutine) {
+                RoutineEditorView()
+            }
+            .fullScreenCover(item: $routineToEdit) { routine in
+                RoutineEditorView(routine: routine)
             }
         }
     }
@@ -74,44 +105,10 @@ struct SplitsView: View {
             modelContext.delete(splits[index])
         }
     }
-}
 
-private struct CreateSplitView: View {
-    @Environment(\.dismiss) private var dismiss
-    @Environment(\.modelContext) private var modelContext
-    @State private var viewModel = SplitEditorViewModel()
-
-    var body: some View {
-        NavigationStack {
-            Form {
-                Section("Split") {
-                    TextField("Name", text: $viewModel.name)
-                }
-
-                Section("Training Days") {
-                    TextEditor(text: $viewModel.dayNamesText)
-                        .frame(minHeight: 120)
-                    Text("One day per line")
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
-                }
-            }
-            .navigationTitle("Create Split")
-            .toolbar {
-                ToolbarItem(placement: .cancellationAction) {
-                    Button("Cancel") {
-                        dismiss()
-                    }
-                }
-
-                ToolbarItem(placement: .confirmationAction) {
-                    Button("Save") {
-                        viewModel.saveSplit(in: modelContext)
-                        dismiss()
-                    }
-                    .disabled(viewModel.name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
-                }
-            }
+    private func deleteRoutines(at offsets: IndexSet) {
+        for index in offsets {
+            modelContext.delete(routines[index])
         }
     }
 }

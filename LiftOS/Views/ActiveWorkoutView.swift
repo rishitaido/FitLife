@@ -10,6 +10,14 @@ struct ActiveWorkoutView: View {
     @State private var selectedExerciseName = ""
     @State private var exerciseForSet: DraftWorkoutExercise?
 
+    init(routine: Routine? = nil) {
+        if let routine {
+            _viewModel = State(initialValue: WorkoutBuilderViewModel(routine: routine))
+        } else {
+            _viewModel = State(initialValue: WorkoutBuilderViewModel())
+        }
+    }
+
     var body: some View {
         NavigationStack {
             List {

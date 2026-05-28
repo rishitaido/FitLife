@@ -5,24 +5,25 @@ struct ContentView: View {
         TabView {
             DashboardView()
                 .tabItem {
-                    Label("Dashboard", systemImage: "house")
+                    Label("Home", systemImage: "house.fill")
                 }
 
             WorkoutsView()
                 .tabItem {
-                    Label("Workouts", systemImage: "figure.strengthtraining.traditional")
-                }
-
-            SplitsView()
-                .tabItem {
-                    Label("Splits", systemImage: "calendar")
+                    Label("Workout", systemImage: "figure.strengthtraining.traditional")
                 }
 
             ProgressView()
                 .tabItem {
-                    Label("Progress", systemImage: "chart.line.uptrend.xyaxis")
+                    Label("Fitness", systemImage: "chart.bar.xaxis")
+                }
+
+            ProfileView()
+                .tabItem {
+                    Label("Profile", systemImage: "person.crop.circle")
                 }
         }
+        .preferredColorScheme(.dark)
     }
 }
 

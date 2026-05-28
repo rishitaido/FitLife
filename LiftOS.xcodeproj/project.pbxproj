@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		5B0AD7AA2FBBBB8B008DE2BC /* HealthModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B0AD7A92FBBBB8B008DE2BC /* HealthModels.swift */; };
+		5B0AD7AC2FBBBC77008DE2BC /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B0AD7AB2FBBBC77008DE2BC /* ProfileView.swift */; };
+		5B0AD7AE2FBFA602008DE2BC /* RoutineEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B0AD7AD2FBFA602008DE2BC /* RoutineEditorView.swift */; };
 		A00000000000000000000101 /* LiftOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000201 /* LiftOSApp.swift */; };
 		A00000000000000000000102 /* Exercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000202 /* Exercise.swift */; };
 		A00000000000000000000103 /* TrainingSplit.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000203 /* TrainingSplit.swift */; };
@@ -24,9 +27,14 @@
 		A0000000000000000000010F /* SplitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000020F /* SplitsView.swift */; };
 		A00000000000000000000110 /* WorkoutDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000210 /* WorkoutDetailView.swift */; };
 		A00000000000000000000111 /* ProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000211 /* ProgressView.swift */; };
+		A00000000000000000000112 /* GoalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000213 /* GoalsView.swift */; };
+		A00000000000000000000113 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000214 /* SettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		5B0AD7A92FBBBB8B008DE2BC /* HealthModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthModels.swift; sourceTree = "<group>"; };
+		5B0AD7AB2FBBBC77008DE2BC /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		5B0AD7AD2FBFA602008DE2BC /* RoutineEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutineEditorView.swift; sourceTree = "<group>"; };
 		A00000000000000000000201 /* LiftOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiftOSApp.swift; sourceTree = "<group>"; };
 		A00000000000000000000202 /* Exercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Exercise.swift; sourceTree = "<group>"; };
 		A00000000000000000000203 /* TrainingSplit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingSplit.swift; sourceTree = "<group>"; };
@@ -45,6 +53,8 @@
 		A00000000000000000000210 /* WorkoutDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutDetailView.swift; sourceTree = "<group>"; };
 		A00000000000000000000211 /* ProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressView.swift; sourceTree = "<group>"; };
 		A00000000000000000000212 /* LiftOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LiftOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000213 /* GoalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsView.swift; sourceTree = "<group>"; };
+		A00000000000000000000214 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -58,11 +68,19 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		5B0AD7AF2FBFA60A008DE2BC /* Docs 2 */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "Docs 2";
+			sourceTree = "<group>";
+		};
 		A00000000000000000000401 = {
 			isa = PBXGroup;
 			children = (
 				A00000000000000000000402 /* LiftOS */,
 				A00000000000000000000409 /* Products */,
+				5B0AD7AF2FBFA60A008DE2BC /* Docs 2 */,
 			);
 			sourceTree = "<group>";
 		};
@@ -94,6 +112,7 @@
 				A00000000000000000000203 /* TrainingSplit.swift */,
 				A00000000000000000000204 /* WorkoutSession.swift */,
 				A00000000000000000000205 /* ProgressionSuggestion.swift */,
+				5B0AD7A92FBBBB8B008DE2BC /* HealthModels.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -109,6 +128,10 @@
 				A0000000000000000000020F /* SplitsView.swift */,
 				A00000000000000000000210 /* WorkoutDetailView.swift */,
 				A00000000000000000000211 /* ProgressView.swift */,
+				A00000000000000000000213 /* GoalsView.swift */,
+				A00000000000000000000214 /* SettingsView.swift */,
+				5B0AD7AB2FBBBC77008DE2BC /* ProfileView.swift */,
+				5B0AD7AD2FBFA602008DE2BC /* RoutineEditorView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -174,7 +197,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1540;
-				LastUpgradeCheck = 1540;
+				LastUpgradeCheck = 2650;
 				TargetAttributes = {
 					A00000000000000000000501 = {
 						CreatedOnToolsVersion = 15.4;
@@ -221,6 +244,8 @@
 				A00000000000000000000105 /* ProgressionSuggestion.swift in Sources */,
 				A00000000000000000000106 /* WorkoutBuilderViewModel.swift in Sources */,
 				A00000000000000000000107 /* SplitEditorViewModel.swift in Sources */,
+				5B0AD7AA2FBBBB8B008DE2BC /* HealthModels.swift in Sources */,
+				5B0AD7AE2FBFA602008DE2BC /* RoutineEditorView.swift in Sources */,
 				A00000000000000000000108 /* HealthKitService.swift in Sources */,
 				A00000000000000000000109 /* Formatters.swift in Sources */,
 				A0000000000000000000010A /* ContentView.swift in Sources */,
@@ -231,6 +256,9 @@
 				A0000000000000000000010F /* SplitsView.swift in Sources */,
 				A00000000000000000000110 /* WorkoutDetailView.swift in Sources */,
 				A00000000000000000000111 /* ProgressView.swift in Sources */,
+				A00000000000000000000112 /* GoalsView.swift in Sources */,
+				5B0AD7AC2FBBBC77008DE2BC /* ProfileView.swift in Sources */,
+				A00000000000000000000113 /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -271,6 +299,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 359CGTPCDJ;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -293,6 +322,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -332,6 +362,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 359CGTPCDJ;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -347,6 +378,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -359,7 +391,6 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "";
-				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -387,7 +418,6 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "";
-				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;

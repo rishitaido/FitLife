@@ -13,7 +13,13 @@ struct LiftOSApp: App {
             SplitDay.self,
             WorkoutSession.self,
             WorkoutExercise.self,
-            WorkoutSet.self
+            WorkoutSet.self,
+            UserGoal.self,
+            DailyHealthSnapshot.self,
+            TimelineEvent.self,
+            Routine.self,
+            PlannedExercise.self,
+            PlannedSet.self
         ])
     }
 }
