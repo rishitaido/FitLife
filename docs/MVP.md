@@ -9,12 +9,14 @@ Build a working local workout tracker that can replace the basic personal use ca
 Must have:
 
 - Basic tab layout
+- Home, Workout, Fitness, and Profile tabs
 - Exercise creation
 - Split creation
 - Workout logging
 - Add sets with weight and reps
 - Save workout session
 - View previous workouts
+- Placeholder health dashboard sections without HealthKit permissions
 
 ## Version 0.2
 

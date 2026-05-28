@@ -39,18 +39,35 @@ Examples:
 - Reduce load
 - Deload if performance drops
 
-### Dashboard
+### Home Dashboard
 
-The dashboard should eventually show:
+The Home dashboard should show:
 
-- Weekly workouts completed
-- Current split
-- Last workout
-- Sleep average
-- Step average
-- Nutrition compliance
-- Body weight trend
-- Readiness score
+- Strain, recovery, and sleep summary.
+- A short coaching message.
+- Nutrition totals imported from Apple Health later.
+- Health monitor cards.
+- A daily timeline for sleep, workouts, cardio, nutrition imports, and weigh-ins.
+
+### Fitness
+
+The Fitness screen should show the last 30 days:
+
+- Activity calendar.
+- Activity summary and trend.
+- Strain performance.
+- Cardio load.
+- Strength volume.
+- Strength progression.
+
+### Profile
+
+The Profile screen should show:
+
+- User header and workout totals.
+- Current week workout timeline.
+- Shortcuts to statistics, exercises, measures, calendar, and settings.
+- Logged workout feed.
 
 ### Health Integration Later
 

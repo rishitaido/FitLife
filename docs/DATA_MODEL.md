@@ -67,6 +67,9 @@ Fields:
 - title
 - date
 - duration
+- totalVolume
+- totalSets
+- prCount
 - exercises
 - notes
 
@@ -116,3 +119,74 @@ Recommendation types:
 - addReps
 - deload
 - insufficientData
+
+## UserGoal
+
+Represents the user's current cut, bulk, or maintenance target.
+
+Fields:
+
+- id
+- goalType
+- calorieTarget
+- proteinTarget
+- stepTarget
+- sleepTarget
+- weeklyWeightRateTarget
+
+## DailyHealthSnapshot
+
+Represents one day of health and nutrition data. Apple Health should populate this later.
+
+Fields:
+
+- id
+- date
+- strainScore
+- recoveryScore
+- sleepScore
+- calories
+- protein
+- carbs
+- fat
+- steps
+- activeEnergy
+- restingHeartRate
+- hrv
+- respiratoryRate
+- spo2
+- bodyTemperature
+- bodyWeight
+
+## TimelineEvent
+
+Represents an item in the Home daily feed.
+
+Fields:
+
+- id
+- date
+- type
+- title
+- subtitle
+- value
+
+Event types:
+
+- sleep
+- strengthWorkout
+- cardio
+- nutrition
+- weighIn
+- recovery
+
+## Routine
+
+Represents a simple saved workout routine.
+
+Fields:
+
+- id
+- name
+- exercises
+- createdAt

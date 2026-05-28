@@ -18,6 +18,24 @@ Build an app that helps answer:
 - Am I recovering well enough to push hard?
 - Am I hitting basic nutrition and sleep targets?
 
+## Product Direction
+
+This app should combine a Hevy-style lifting tracker with a health/recovery dashboard.
+
+The app is meant to help users cut, bulk, or maintain without overthinking. It should use workout history, body weight trends, nutrition totals, sleep, steps, and recovery signals to give simple guidance.
+
+The app should not become a food logging app. Nutrition should be imported from Apple Health when HealthKit is implemented.
+
+The main value is not just storing workouts. The main value is answering:
+
+- Am I on track?
+- Should I push today?
+- Am I recovering?
+- Am I progressing?
+- Do I need to adjust calories, steps, protein, or training?
+
+Use simple explainable logic before adding anything AI-based.
+
 ## MVP Scope
 
 Prioritize these features first:
@@ -150,10 +168,12 @@ The app should feel simple and fast.
 
 Main tabs:
 
-- Dashboard
-- Workouts
-- Splits
-- Progress
+- Home
+- Workout
+- Fitness
+- Profile
+
+Settings should be reachable from Profile instead of being a main tab.
 
 Avoid clutter.
 
